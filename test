@@ -1,0 +1,4 @@
+git init
+git add .
+git commit -m "Initial commit for Smart Notepad App with Login"
+git remote add origin URL_REPOSITORI_ANDA
